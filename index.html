@@ -5,22 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>مطعم لا كوزين - فاطمة أبو معيلق</title>
   <script>
-    const b = "https://jsdelivr.net" + "@5.3.3/dist/";
-    document.write('<link rel="stylesheet" href="' + b + 'css/bootstrap.rtl.min.css">');
-    document.write('<script src="' + b + 'js/bootstrap.bundle.min.js"><\/script>');
+    const u = ["https://jsdelivr.net", "npm", "bootstrap@5.3.3", "dist"].join("/");
+    document.write('<link rel="stylesheet" href="' + u + '/css/bootstrap.rtl.min.css">');
+    document.write('<script src="' + u + '/js/bootstrap.bundle.min.js"><\/script>');
   </script>
   <style>
     body { padding-top: 56px; font-family: Tahoma, Arial, sans-serif; }
-    .slide-box { height: 70vh; background-size: cover; background-position: center; }
-    .s1 { background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://unsplash.com'); }
-    .s2 { background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://unsplash.com'); }
-    .s3 { background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://unsplash.com'); }
+    .hero { height: 70vh; background-size: cover; background-position: center; }
     .card-img-top { height: 210px; object-fit: cover; }
   </style>
 </head>
 <body>
 
-  <!-- 1. Navbar -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
     <div class="container">
       <a class="navbar-brand fw-bold" href="#home">مطعم لا كوزين</a>
@@ -39,11 +35,10 @@
     </div>
   </nav>
 
-  <!-- 2. Carousel -->
   <div id="home" class="carousel slide" data-bs-ride="carousel">
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <div class="slide-box s1 d-flex align-items-center justify-content-center text-center text-white">
+        <div class="hero d-flex align-items-center justify-content-center text-center text-white" style="background-image:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://unsplash.com')">
           <div class="carousel-caption position-static">
             <h1 class="display-5 fw-bold">أهلًا بكم في مطعم لا كوزين</h1>
             <p class="lead">استمتع بتجربة طعام راقية بأفضل صورها</p>
@@ -51,7 +46,7 @@
         </div>
       </div>
       <div class="carousel-item">
-        <div class="slide-box s2 d-flex align-items-center justify-content-center text-center text-white">
+        <div class="hero d-flex align-items-center justify-content-center text-center text-white" style="background-image:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://unsplash.com')">
           <div class="carousel-caption position-static">
             <h2 class="display-5 fw-bold">أجواء مثالية</h2>
             <p class="lead">المكان المثالي لكل المناسبات</p>
@@ -59,7 +54,7 @@
         </div>
       </div>
       <div class="carousel-item">
-        <div class="slide-box s3 d-flex align-items-center justify-content-center text-center text-white">
+        <div class="hero d-flex align-items-center justify-content-center text-center text-white" style="background-image:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://unsplash.com')">
           <div class="carousel-caption position-static">
             <h2 class="display-5 fw-bold">نكهات استثنائية</h2>
             <p class="lead">أطباق طازجة محضّرة بشغف على يد أمهر الطهاة</p>
@@ -70,8 +65,6 @@
     <button class="carousel-control-prev" type="button" data-bs-target="#home" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
     <button class="carousel-control-next" type="button" data-bs-target="#home" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
   </div>
-
-  <!-- 3. Menu -->
   <section id="menu" class="py-5">
     <div class="container">
       <div class="text-center mb-5">
@@ -81,7 +74,7 @@
       <div class="row g-4">
         <div class="col-lg-4 col-md-6 col-12">
           <div class="card h-100 shadow-sm">
-            <img src="https://unsplash.com" class="card-img-top" alt="سلطة">
+            <div class="card-img-top d-flex align-items-center justify-content-center bg-success-subtle display-1">🥗</div>
             <div class="card-body d-flex flex-column">
               <h5 class="card-title fw-bold">سلطة متوسطية</h5>
               <p class="card-text text-muted flex-grow-1">خضار طازجة، وجبنة فيتا، وزيتون، وطماطم مجففة مع صلصة البلسميك.</p>
@@ -94,7 +87,7 @@
         </div>
         <div class="col-lg-4 col-md-6 col-12">
           <div class="card h-100 shadow-sm">
-            <img src="https://unsplash.com" class="card-img-top" alt="بيتزا">
+            <div class="card-img-top d-flex align-items-center justify-content-center bg-warning-subtle display-1">🍕</div>
             <div class="card-body d-flex flex-column">
               <h5 class="card-title fw-bold">بيتزا مارغريتا</h5>
               <p class="card-text text-muted flex-grow-1">بيتزا إيطالية كلاسيكية بجبنة الموتزاريلا الطازجة والريحان وصلصة الطماطم الخاصة بنا.</p>
@@ -107,7 +100,7 @@
         </div>
         <div class="col-lg-4 col-md-6 col-12">
           <div class="card h-100 shadow-sm">
-            <img src="https://unsplash.com" class="card-img-top" alt="ستيك">
+            <div class="card-img-top d-flex align-items-center justify-content-center bg-danger-subtle display-1">🥩</div>
             <div class="card-body d-flex flex-column">
               <h5 class="card-title fw-bold">ستيك ريب آي مشوي</h5>
               <p class="card-text text-muted flex-grow-1">لحم بقري معتّق فاخر، مشوي بإتقان ويُقدَّم مع خضار محمّصة وزبدة الأعشاب.</p>
@@ -120,7 +113,7 @@
         </div>
         <div class="col-lg-4 col-md-6 col-12">
           <div class="card h-100 shadow-sm">
-            <img src="https://unsplash.com" class="card-img-top" alt="معكرونة">
+            <div class="card-img-top d-flex align-items-center justify-content-center bg-light display-1">🍝</div>
             <div class="card-body d-flex flex-column">
               <h5 class="card-title fw-bold">معكرونة بالكمأة (ترافل)</h5>
               <p class="card-text text-muted flex-grow-1">فيتوتشيني مصنوعة يدويًا بصلصة كريمة الكمأة السوداء ورقائق جبنة البارميزان.</p>
@@ -133,7 +126,7 @@
         </div>
         <div class="col-lg-4 col-md-6 col-12">
           <div class="card h-100 shadow-sm">
-            <img src="https://unsplash.com" class="card-img-top" alt="سلمون">
+            <div class="card-img-top d-flex align-items-center justify-content-center bg-info-subtle display-1">🐟</div>
             <div class="card-body d-flex flex-column">
               <h5 class="card-title fw-bold">سلمون محمّر في المقلاة</h5>
               <p class="card-text text-muted flex-grow-1">سلمون أطلسي بصلصة الليمون والشبت، مع الهليون وأرز الكينوا.</p>
@@ -146,7 +139,7 @@
         </div>
         <div class="col-lg-4 col-md-6 col-12">
           <div class="card h-100 shadow-sm">
-            <img src="https://unsplash.com" class="card-img-top" alt="حلوى">
+            <div class="card-img-top d-flex align-items-center justify-content-center bg-secondary-subtle display-1">🍫</div>
             <div class="card-body d-flex flex-column">
               <h5 class="card-title fw-bold">كيكة الشوكولاتة الذائبة (لافا كيك)</h5>
               <p class="card-text text-muted flex-grow-1">كيكة شوكولاتة غنية بقلب ذائب، تُقدَّم مع آيس كريم الفانيلا.</p>
@@ -161,7 +154,6 @@
     </div>
   </section>
 
-  <!-- 4. About -->
   <section id="about" class="py-5 bg-light">
     <div class="container">
       <div class="row align-items-center g-4">
@@ -177,7 +169,11 @@
           </ul>
         </div>
         <div class="col-md-6">
-          <img src="https://unsplash.com" class="img-fluid rounded-4 shadow" alt="قصتنا">
+          <div class="p-5 bg-success text-white rounded-4 shadow text-center">
+            <div class="display-1 mb-3">🍽️</div>
+            <h3 class="fw-bold">مطعم لا كوزين</h3>
+            <p class="mb-0">أكثر من 20 عامًا من الخبرة في فنون الطهي</p>
+          </div>
         </div>
       </div>
     </div>
@@ -185,3 +181,63 @@
 
   <section class="py-5 bg-white text-center">
     <div class="container">
+      <h2 class="fw-bold mb-2">احجز طاولتك</h2>
+      <p class="text-muted mb-4">احجز طاولتك الآن لتجربة طعام لا تُنسى</p>
+      <button class="btn btn-success btn-lg px-4 fw-bold" data-bs-toggle="modal" data-bs-target="#bookModal">احجز طاولة</button>
+    </div>
+  </section>
+
+  <div class="modal fade" id="bookModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title">احجز طاولتك</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3"><label class="form-label">الاسم الكامل</label><input type="text" class="form-control" required></div>
+            <div class="mb-3"><label class="form-label">رقم الهاتف</label><input type="tel" class="form-control" required></div>
+            <div class="mb-3"><label class="form-label">التاريخ</label><input type="date" class="form-control" required></div>
+            <div class="mb-3">
+              <label class="form-label">عدد الأشخاص</label>
+              <select class="form-select"><option>شخصان</option><option>4 أشخاص</option><option>6+ أشخاص</option></select>
+            </div>
+            <button type="submit" class="btn btn-success w-100 fw-bold">تأكيد الحجز</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer id="contact" class="bg-dark text-light pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 text-end">
+        <div class="col-md-4">
+          <h5 class="text-success fw-bold mb-3">موقعنا</h5>
+          <p class="mb-1">123 شارع الذوّاقة، مدينة غزة، فلسطين</p>
+          <p class="mb-1">الهاتف: <span dir="ltr">0597352018</span></p>
+          <p>البريد الإلكتروني: fatmhabwmylq@gmail.com</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-success fw-bold mb-3">ساعات العمل</h5>
+          <p class="mb-1">الإثنين - الجمعة: 11:00 صباحًا - 10:00 مساءً</p>
+          <p class="mb-1">السبت: 10:00 صباحًا - 11:00 مساءً</p>
+          <p>الأحد: 10:00 صباحًا - 9:00 مساءً</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-success fw-bold mb-3">تابعنا</h5>
+          <p class="mb-3">ابقَ على تواصل معنا لتصلك آخر الأخبار والعروض الخاصة</p>
+          <div class="d-flex gap-2">
+            <a href="#" class="btn btn-outline-light btn-sm">فيسبوك</a>
+            <a href="#" class="btn btn-outline-light btn-sm">إنستغرام</a>
+            <a href="#" class="btn btn-outline-light btn-sm">تويتر</a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="text-center text-secondary small">© 2026 مطعم لا كوزين. جميع الحقوق محفوظة. | جامعة الأقصى - إعداد الطالبة: فاطمة أبو معيلق</div>
+    </div>
+  </footer>
+</body>
+</html>
